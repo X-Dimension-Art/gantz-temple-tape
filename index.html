@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<title>GANTZ 羅鼎院の夜</title>
+<meta name="description" content="GANTZ 羅鼎院の夜。ビデオカメラを持って、仁王像の門をくぐる。見ていない間だけ、像は近づいてくる。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GANTZ 羅鼎院の夜">
+<meta property="og:description" content="GANTZ 羅鼎院の夜。ビデオカメラを持って、仁王像の門をくぐる。見ていない間だけ、像は近づいてくる。">
+<meta property="og:url" content="https://x-dimension-art.github.io/gantz-temple-tape/">
+<meta property="og:image" content="https://x-dimension-art.github.io/gantz-temple-tape/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GANTZ 羅鼎院の夜">
+<meta name="twitter:description" content="GANTZ 羅鼎院の夜。ビデオカメラを持って、仁王像の門をくぐる。見ていない間だけ、像は近づいてくる。">
+<meta name="twitter:image" content="https://x-dimension-art.github.io/gantz-temple-tape/preview.png">
+<link rel="stylesheet" href="./style.css?v=9fda4ad6">
+</head>
+<body>
+<div id="app">
+  <div id="screen"><canvas id="c" width="960" height="720"></canvas></div>
+  <div id="panel">
+    <div class="row top">
+      <div class="lamp" id="lamp"></div>
+      <button class="mini" id="photo" aria-label="フォト">PHOTO</button>
+      <button class="mini" id="snd" aria-label="音">音 ON</button>
+    </div>
+    <div class="row main">
+      <div class="grp">
+        <div class="rocker"><button id="zw" aria-label="広角">W</button><button id="zt" aria-label="望遠">T</button></div>
+        <div class="lbl">ズーム</div>
+      </div>
+      <div class="grp" id="steps" hidden>
+        <div class="pad">
+          <button id="fwd" class="step" aria-label="前へ" disabled>▲</button>
+          <button id="back" class="step" aria-label="後ろへ" disabled>▼</button>
+        </div>
+        <div class="lbl">移動</div>
+      </div>
+      <div class="grp">
+        <button id="gun" aria-label="Xガン"><i></i></button>
+        <div class="lbl">Xガン</div>
+      </div>
+    </div>
+    <div class="row tray" id="tray" hidden>
+      <img id="thumb" alt="">
+      <div class="grp"><button class="mini big" id="save" aria-label="保存">保存</button><div class="lbl">フォト</div></div>
+    </div>
+    <div class="grille"></div>
+  </div>
+</div>
+<script type="module" src="./app.js?v=e191c4b9"></script>
+</body>
+</html>
